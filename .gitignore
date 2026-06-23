@@ -1,0 +1,9 @@
+.DS_Store
+.venv/
+__pycache__/
+*.pyc
+*.onnx
+data/
+output.jpg
+face_dbs/*
+!face_dbs/README.md
